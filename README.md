@@ -1,4 +1,4 @@
-# 😊 DeepFER - Real-Time Facial Emotion Recognition
+# 😊 Real-Time Facial Emotion Recognition
 
 <p align="center">
 
@@ -14,7 +14,7 @@
 
 # 📌 Project Overview
 
-DeepFER is a **Real-Time Facial Emotion Recognition** system developed using **Deep Learning** and **Transfer Learning** with the **VGG16 architecture**.
+A **Real-Time Facial Emotion Recognition** system developed using **Deep Learning** and **Transfer Learning** with the **VGG16 architecture**.
 
 The model detects human facial expressions from an image or webcam and classifies them into one of **seven emotions**.
 
@@ -46,7 +46,7 @@ The project was trained using the **FER2013 dataset** and implemented using **Te
 
 # 🧠 Model Architecture
 
-The DeepFER model is based on **Transfer Learning** using **VGG16**.
+The model is based on **Transfer Learning** using **VGG16**.
 
 Architecture:
 
@@ -168,43 +168,6 @@ DeepFER
 └── README.md
 ```
 
----
-
-# ⚙️ Installation
-
-Clone the repository.
-
-```bash
-git clone https://github.com/charlie00769/DeepFER-Facial-Emotion-Recognition.git
-```
-
-Move inside the project.
-
-```bash
-cd DeepFER-Facial-Emotion-Recognition
-```
-
-Create a virtual environment.
-
-```bash
-python -m venv .venv
-```
-
-Activate it.
-
-### Windows
-
-```bash
-.venv\Scripts\activate
-```
-
-Install dependencies.
-
-```bash
-pip install -r requirements.txt
-```
-
----
 
 # 📥 Model File
 
