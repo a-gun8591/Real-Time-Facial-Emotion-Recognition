@@ -245,28 +245,4 @@ python src/predict.py test_images/happy.jpg
 - Edge AI optimization.
 - Emotion analytics dashboard.
 
----
 
-# 👨‍💻 Author
-
-## Aayush Gundal
-
-**B.Tech Computer Science Engineering (AI & Data Science)**
-
-GitHub
-
-https://github.com/a-gun8591
-
----
-
-# ⭐ If you like this project
-
-If you found this project helpful, please consider giving it a ⭐ on GitHub.
-
-It really helps and motivates future development.
-
----
-
-## 📜 License
-
-This project is released under the **MIT License**.
