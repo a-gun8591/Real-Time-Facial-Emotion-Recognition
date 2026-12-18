@@ -152,7 +152,6 @@ pip install -r requirements.txt
 
 The trained model `final_model.keras` is not included in the repository because it exceeds GitHub's 100 MB file size limit.
 
-Download it from **[MODEL DOWNLOAD LINK]** and place it inside the `models/` folder before running the application:
 
 ```
 models/final_model.keras
@@ -181,9 +180,6 @@ python src/predict.py test_images/happy.jpg
 - Optimize for edge devices
 - Build an emotion analytics dashboard
 
-## 📄 License
-
-This project is licensed under the MIT License.
 
 ## 🙏 Acknowledgements
 
