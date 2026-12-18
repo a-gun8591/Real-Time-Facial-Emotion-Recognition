@@ -249,13 +249,13 @@ python src/predict.py test_images/happy.jpg
 
 # 👨‍💻 Author
 
-## Kaustubh Valanjuwani
+## Aayush Gundal
 
 **B.Tech Computer Science Engineering (AI & Data Science)**
 
 GitHub
 
-https://github.com/charlie00769
+https://github.com/a-gun8591
 
 ---
 
